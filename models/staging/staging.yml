@@ -1,0 +1,26 @@
+version: 2
+sources:
+  - name: metroeats_raw
+    schema: "{{ target.schema }}_raw"
+    tables:
+      - name: orders
+        identifier: fp_orders
+        description: MetroEats source projection for orders.
+      - name: customers
+        identifier: fp_customers
+        description: MetroEats source projection for customers.
+      - name: restaurants
+        identifier: fp_restaurants
+        description: MetroEats source projection for restaurants.
+      - name: menu_items
+        identifier: fp_menu_items
+        description: MetroEats source projection for menu_items.
+models:
+  - name: stg_orders
+    description: Typed and cleaned orders source.
+  - name: stg_customers
+    description: Typed and cleaned customers source.
+  - name: stg_restaurants
+    description: Typed and cleaned restaurants source.
+  - name: stg_menu_items
+    description: Typed and cleaned menu_items source.

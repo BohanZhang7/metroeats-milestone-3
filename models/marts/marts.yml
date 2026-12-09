@@ -1,0 +1,97 @@
+version: 2
+models:
+  - name: dim_customer
+    description: "One row per observed customer version plus an Unknown row. Historical orders before observation use Unknown."
+    columns:
+      - name: customer_key
+        data_tests:
+          # Repeated dim customer keys would duplicate MetroEats sales lines or their dimension joins.
+          - unique
+          # A missing dim customer key would make a sales line untraceable or prevent dimension lookup.
+          - not_null
+  - name: dim_restaurant
+    description: "One row per restaurant. Current cuisine and location labels."
+    columns:
+      - name: restaurant_key
+        data_tests:
+          # Repeated dim restaurant keys would duplicate MetroEats sales lines or their dimension joins.
+          - unique
+          # A missing dim restaurant key would make a sales line untraceable or prevent dimension lookup.
+          - not_null
+  - name: dim_menu_item
+    description: "One row per menu item. Catalog restaurant ID is descriptive and does not attribute the actual sale."
+    columns:
+      - name: item_key
+        data_tests:
+          # Repeated dim menu item keys would duplicate MetroEats sales lines or their dimension joins.
+          - unique
+          # A missing dim menu item key would make a sales line untraceable or prevent dimension lookup.
+          - not_null
+  - name: dim_date
+    description: "One row per calendar date during 2024 and 2025."
+    columns:
+      - name: date_key
+        data_tests:
+          # Repeated dim date keys would duplicate MetroEats sales lines or their dimension joins.
+          - unique
+          # A missing dim date key would make a sales line untraceable or prevent dimension lookup.
+          - not_null
+  - name: fct_order_lines
+    description: "One row per original CSV order line including duplicate-looking records. Gross amount is before discount."
+    columns:
+      - name: order_line_key
+        data_tests:
+          # Repeated fct order lines keys would duplicate MetroEats sales lines or their dimension joins.
+          - unique
+          # A missing fct order lines key would make a sales line untraceable or prevent dimension lookup.
+          - not_null
+      - name: customer_key
+        data_tests:
+          # A blank customer_key would drop an order line from the related breakdown.
+          - not_null
+          # An orphan customer_key would lose gross sales when an analyst joins to dim_customer.
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: restaurant_key
+        data_tests:
+          # A blank restaurant_key would drop an order line from the related breakdown.
+          - not_null
+          # An orphan restaurant_key would lose gross sales when an analyst joins to dim_restaurant.
+          - relationships:
+              arguments:
+                to: ref('dim_restaurant')
+                field: restaurant_key
+      - name: item_key
+        data_tests:
+          # A blank item_key would drop an order line from the related breakdown.
+          - not_null
+          # An orphan item_key would lose gross sales when an analyst joins to dim_menu_item.
+          - relationships:
+              arguments:
+                to: ref('dim_menu_item')
+                field: item_key
+      - name: date_key
+        data_tests:
+          # A blank date_key would drop an order line from the related breakdown.
+          - not_null
+          # An orphan date_key would lose gross sales when an analyst joins to dim_date.
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: order_status
+        data_tests:
+          # Blank statuses hide lines from delivered and cancellation reports.
+          - not_null
+          # Unexpected status labels can silently exclude sales from delivered KPIs.
+          - accepted_values:
+              arguments:
+                values: [delivered, cancelled]
+
+# Custom SQL test: order_line_business_rules. Missing, duplicated or mispriced
+# lines alter restaurant rankings and monthly revenue. Quantity flags preserve
+# the separation between observed sales and the sensitivity case.
+# Custom SQL test: customer_snapshot_versions. Overlapping versions would
+# inflate gross sales during customer joins. Each customer needs one open version.

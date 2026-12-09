@@ -1,0 +1,201 @@
+customer_id,city,state,zip,loyalty_tier,signup_date
+1,Miami,FL,33101,Bronze,2024-05-18
+2,San Francisco,CA,94103,Bronze,2024-02-19
+3,Austin,TX,78701,Silver,2025-03-25
+4,Austin,TX,78704,Bronze,2024-09-28
+5,Austin,TX,78704,Gold,2024-03-27
+6,Boston,MA,02108,Gold,2024-10-07
+7,San Francisco,CA,94103,Bronze,2024-08-24
+8,Chicago,IL,60601,Gold,2025-03-22
+9,Austin,TX,78704,Silver,2025-02-05
+10,Austin,TX,78704,Bronze,2024-02-17
+11,San Francisco,CA,94103,Bronze,2024-03-01
+12,Boston,MA,02108,Bronze,2024-05-24
+13,Boston,MA,02108,Silver,2023-03-11
+14,Portland,OR,97201,Silver,2023-02-20
+15,Chicago,IL,60601,Bronze,2024-08-03
+16,Denver,CO,80202,Bronze,2023-07-23
+17,Boston,MA,02108,Gold,2024-12-08
+18,Austin,TX,78701,Gold,2025-05-03
+19,Boston,MA,02108,Gold,2023-09-20
+20,Miami,FL,33101,Gold,2024-10-30
+21,Phoenix,AZ,85001,Gold,2025-02-20
+22,Austin,TX,78704,Bronze,2024-01-17
+23,Phoenix,AZ,85001,Bronze,2024-12-26
+24,Denver,CO,80202,Silver,2025-06-02
+25,Miami,FL,33101,Gold,2025-04-15
+26,Phoenix,AZ,85001,Silver,2025-01-27
+27,Boston,MA,02108,Bronze,2024-08-29
+28,Miami,FL,33101,Silver,2023-06-27
+29,Austin,TX,78701,Silver,2023-04-02
+30,Chicago,IL,60601,Silver,2023-01-24
+31,Austin,TX,78704,Bronze,2023-02-28
+32,Phoenix,AZ,85001,Gold,2024-05-15
+33,Austin,TX,78701,Gold,2025-03-30
+34,Miami,FL,33101,Gold,2024-12-25
+35,Austin,TX,78701,Bronze,2025-01-28
+36,Austin,TX,78701,Gold,2024-06-29
+37,Miami,FL,33101,Silver,2025-06-02
+38,Chicago,IL,60601,Gold,2024-12-20
+39,Phoenix,AZ,85001,Bronze,2024-11-30
+40,Chicago,IL,60601,Gold,2023-10-29
+41,Denver,CO,80202,Gold,2024-04-19
+42,Austin,TX,78704,Bronze,2023-07-06
+43,San Francisco,CA,94103,Silver,2024-06-25
+44,Chicago,IL,60601,Bronze,2024-11-19
+45,Denver,CO,80202,Silver,2024-08-27
+46,Portland,OR,97201,Gold,2024-05-22
+47,Austin,TX,78704,Silver,2025-05-09
+48,Chicago,IL,60601,Bronze,2024-08-10
+49,Portland,OR,97201,Silver,2023-04-07
+50,Miami,FL,33101,Silver,2024-10-14
+51,Denver,CO,80202,Gold,2023-01-31
+52,Chicago,IL,60601,Bronze,2025-05-12
+53,Denver,CO,80202,Gold,2025-01-11
+54,Miami,FL,33101,Gold,2024-09-10
+55,Phoenix,AZ,85001,Silver,2025-01-03
+56,Boston,MA,02108,Bronze,2024-01-03
+57,Seattle,WA,98101,Bronze,2024-02-09
+58,Seattle,WA,98101,Bronze,2024-06-09
+59,Denver,CO,80202,Bronze,2024-01-14
+60,Austin,TX,78701,Bronze,2023-12-24
+61,Chicago,IL,60601,Silver,2025-05-24
+62,Seattle,WA,98101,Silver,2024-06-13
+63,Seattle,WA,98101,Gold,2024-05-11
+64,Denver,CO,80202,Silver,2023-02-16
+65,Portland,OR,97201,Gold,2025-05-07
+66,Chicago,IL,60601,Silver,2025-01-09
+67,Austin,TX,78704,Silver,2024-10-16
+68,Miami,FL,33101,Silver,2025-01-10
+69,Boston,MA,02108,Silver,2023-02-13
+70,Chicago,IL,60601,Gold,2023-06-28
+71,Boston,MA,02108,Bronze,2024-01-09
+72,Seattle,WA,98101,Silver,2023-10-07
+73,Chicago,IL,60601,Bronze,2023-12-11
+74,Boston,MA,02108,Gold,2025-03-23
+75,Denver,CO,80202,Silver,2023-07-13
+76,Denver,CO,80202,Silver,2023-09-21
+77,Seattle,WA,98101,Gold,2024-06-19
+78,San Francisco,CA,94103,Silver,2023-04-23
+79,Phoenix,AZ,85001,Bronze,2024-03-03
+80,Seattle,WA,98101,Gold,2023-09-07
+81,Portland,OR,97201,Bronze,2024-04-22
+82,Austin,TX,78701,Silver,2024-04-04
+83,Chicago,IL,60601,Gold,2025-05-20
+84,Denver,CO,80202,Gold,2023-11-03
+85,Seattle,WA,98101,Bronze,2025-05-02
+86,Miami,FL,33101,Bronze,2023-11-27
+87,Portland,OR,97201,Bronze,2025-03-26
+88,Phoenix,AZ,85001,Gold,2023-11-29
+89,San Francisco,CA,94103,Gold,2024-09-23
+90,Denver,CO,80202,Silver,2024-02-15
+91,San Francisco,CA,94103,Silver,2025-03-27
+92,Austin,TX,78701,Silver,2024-08-30
+93,Seattle,WA,98101,Silver,2024-06-09
+94,Chicago,IL,60601,Bronze,2023-02-17
+95,Denver,CO,80202,Gold,2023-04-25
+96,Portland,OR,97201,Bronze,2023-07-15
+97,Miami,FL,33101,Silver,2023-12-23
+98,Austin,TX,78704,Bronze,2024-07-20
+99,Austin,TX,78701,Silver,2023-02-25
+100,Denver,CO,80202,Bronze,2023-11-05
+101,Austin,TX,78701,Bronze,2023-06-09
+102,Austin,TX,78701,Bronze,2024-09-20
+103,Phoenix,AZ,85001,Gold,2024-02-28
+104,Boston,MA,02108,Silver,2024-09-03
+105,Seattle,WA,98101,Silver,2024-11-04
+106,Seattle,WA,98101,Silver,2024-07-05
+107,Seattle,WA,98101,Silver,2023-11-24
+108,San Francisco,CA,94103,Gold,2023-08-24
+109,Austin,TX,78704,Silver,2024-08-18
+110,Austin,TX,78701,Silver,2024-10-22
+111,Phoenix,AZ,85001,Gold,2024-12-17
+112,San Francisco,CA,94103,Bronze,2023-05-20
+113,Seattle,WA,98101,Bronze,2024-09-08
+114,Austin,TX,78704,Gold,2023-02-12
+115,Austin,TX,78701,Bronze,2024-10-23
+116,Phoenix,AZ,85001,Bronze,2024-10-04
+117,Austin,TX,78701,Bronze,2024-02-25
+118,Chicago,IL,60601,Gold,2024-07-31
+119,Portland,OR,97201,Silver,2023-08-14
+120,San Francisco,CA,94103,Bronze,2023-04-28
+121,Austin,TX,78701,Gold,2024-08-23
+122,Phoenix,AZ,85001,Gold,2025-02-02
+123,Seattle,WA,98101,Gold,2023-12-04
+124,Miami,FL,33101,Bronze,2023-12-24
+125,Austin,TX,78701,Bronze,2024-03-14
+126,Chicago,IL,60601,Gold,2024-08-06
+127,Phoenix,AZ,85001,Gold,2024-12-14
+128,Boston,MA,02108,Gold,2024-06-29
+129,Denver,CO,80202,Silver,2025-04-11
+130,Phoenix,AZ,85001,Silver,2023-06-22
+131,Portland,OR,97201,Gold,2023-10-21
+132,Miami,FL,33101,Silver,2024-06-19
+133,San Francisco,CA,94103,Gold,2023-05-25
+134,Seattle,WA,98101,Bronze,2023-03-17
+135,Seattle,WA,98101,Gold,2024-11-25
+136,Seattle,WA,98101,Silver,2025-03-20
+137,Miami,FL,33101,Gold,2023-06-21
+138,Seattle,WA,98101,Silver,2025-03-31
+139,Miami,FL,33101,Gold,2024-09-08
+140,Miami,FL,33101,Gold,2025-05-09
+141,San Francisco,CA,94103,Bronze,2024-12-02
+142,San Francisco,CA,94103,Gold,2025-05-06
+143,Austin,TX,78704,Silver,2023-12-06
+144,Chicago,IL,60601,Bronze,2023-08-26
+145,Boston,MA,02108,Silver,2023-02-06
+146,Austin,TX,78704,Gold,2023-10-15
+147,Portland,OR,97201,Bronze,2024-08-16
+148,San Francisco,CA,94103,Bronze,2025-03-02
+149,Miami,FL,33101,Gold,2024-10-20
+150,Seattle,WA,98101,Silver,2023-09-21
+151,Boston,MA,02108,Gold,2023-10-18
+152,Boston,MA,02108,Bronze,2024-10-22
+153,San Francisco,CA,94103,Silver,2024-10-24
+154,Boston,MA,02108,Bronze,2024-02-14
+155,Portland,OR,97201,Gold,2023-11-24
+156,Phoenix,AZ,85001,Silver,2023-07-23
+157,Austin,TX,78701,Bronze,2024-08-16
+158,San Francisco,CA,94103,Silver,2024-10-30
+159,Miami,FL,33101,Gold,2025-01-22
+160,Phoenix,AZ,85001,Bronze,2025-05-16
+161,Portland,OR,97201,Silver,2023-07-14
+162,Seattle,WA,98101,Silver,2024-03-30
+163,Austin,TX,78701,Silver,2024-03-30
+164,Chicago,IL,60601,Silver,2023-06-08
+165,Portland,OR,97201,Gold,2023-03-01
+166,Portland,OR,97201,Gold,2025-03-16
+167,Denver,CO,80202,Silver,2023-07-13
+168,Phoenix,AZ,85001,Gold,2023-04-14
+169,Chicago,IL,60601,Gold,2025-01-28
+170,Boston,MA,02108,Bronze,2024-05-05
+171,San Francisco,CA,94103,Bronze,2024-12-19
+172,Austin,TX,78701,Silver,2025-04-01
+173,Seattle,WA,98101,Silver,2023-12-16
+174,San Francisco,CA,94103,Silver,2024-08-23
+175,Seattle,WA,98101,Bronze,2023-08-18
+176,Chicago,IL,60601,Bronze,2025-03-26
+177,Austin,TX,78704,Bronze,2025-03-13
+178,Austin,TX,78701,Silver,2025-04-07
+179,Phoenix,AZ,85001,Silver,2023-01-14
+180,Denver,CO,80202,Bronze,2024-12-11
+181,Miami,FL,33101,Bronze,2024-10-07
+182,Seattle,WA,98101,Gold,2023-12-13
+183,Boston,MA,02108,Gold,2024-07-18
+184,Portland,OR,97201,Silver,2024-03-12
+185,Phoenix,AZ,85001,Gold,2024-12-29
+186,Portland,OR,97201,Silver,2024-08-09
+187,Boston,MA,02108,Gold,2024-01-19
+188,Phoenix,AZ,85001,Silver,2024-07-08
+189,Portland,OR,97201,Gold,2024-12-17
+190,Chicago,IL,60601,Bronze,2023-11-16
+191,Austin,TX,78704,Gold,2023-06-09
+192,San Francisco,CA,94103,Bronze,2023-01-09
+193,Austin,TX,78704,Silver,2023-09-07
+194,San Francisco,CA,94103,Silver,2023-02-25
+195,Portland,OR,97201,Silver,2024-01-16
+196,Austin,TX,78701,Silver,2023-07-20
+197,Austin,TX,78701,Bronze,2024-10-27
+198,Chicago,IL,60601,Silver,2025-01-20
+199,Chicago,IL,60601,Silver,2024-11-14
+200,Seattle,WA,98101,Silver,2023-05-30

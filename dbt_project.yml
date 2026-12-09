@@ -1,0 +1,21 @@
+name: metroeats
+version: '1.0.0'
+config-version: 2
+profile: metroeats
+models:
+  metroeats:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table
+seeds:
+  metroeats:
+    +schema: raw
+    fp_customers:
+      +column_types:
+        zip: varchar
+    fp_restaurants:
+      +column_types:
+        zip: varchar

@@ -1,0 +1,8 @@
+metroeats:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: metroeats.duckdb
+      schema: main
+      threads: 1
