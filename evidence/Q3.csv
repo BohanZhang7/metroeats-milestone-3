@@ -1,0 +1,16 @@
+item_category,item_id,item_name,gross_sales,item_rank,category_share_pct,lead_over_next_item
+appetizer,13,Item 13,1014.64,1,8.47,40.33
+appetizer,118,Item 118,974.31,2,8.14,109.35
+appetizer,80,Item 80,864.96,3,7.22,67.72
+dessert,142,Item 142,1224.18,1,6.08,248.79
+dessert,8,Item 8,975.39,2,4.85,5.74
+dessert,96,Item 96,969.65,3,4.82,9.57
+drink,25,Item 25,1486.55,1,8.16,357.59
+drink,129,Item 129,1128.96,2,6.19,233.76
+drink,136,Item 136,895.20,3,4.91,81.92
+entree,74,Item 74,1268.19,1,8.71,172.01
+entree,148,Item 148,1096.18,2,7.53,66.24
+entree,87,Item 87,1029.94,3,7.07,7.31
+side,140,Item 140,1160.12,1,8.38,213.56
+side,119,Item 119,946.56,2,6.84,157.52
+side,48,Item 48,789.04,3,5.7,4.75

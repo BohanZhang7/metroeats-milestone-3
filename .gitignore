@@ -3,3 +3,7 @@ target/
 logs/
 *.duckdb*
 .user.yml
+
+.pbi/
+*.pbix
+__pycache__/

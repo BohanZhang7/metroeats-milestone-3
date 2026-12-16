@@ -1,0 +1,41 @@
+cuisine,restaurant_name,gross_sales,gross_without_flags,cuisine_rank
+bbq,"Smoke Stack #3",5523.18,1950.27,1
+bbq,Smoke Stack,5472.59,1703.66,2
+bbq,"Smoke Stack #2",5237.19,1858.32,3
+bbq,"Smoke Stack #4",2303.77,2303.77,4
+burgers,Patty Palace,6351.82,1778.02,1
+burgers,"Patty Palace #2",3621.06,2549.88,2
+burgers,"Patty Palace #3",2589.51,1523.28,3
+burgers,"Patty Palace #4",1499.62,1499.62,4
+indian,"Spice Route #4",5608.19,2387.72,1
+indian,"Spice Route #3",3399.03,1927.89,2
+indian,"Spice Route #2",1758.89,1758.89,3
+indian,Spice Route,1666.24,1666.24,4
+mexican,El Toro,4056.06,2066.16,1
+mexican,"El Toro #3",3875.90,1885.01,2
+mexican,"El Toro #2",2643.36,2081.04,3
+mexican,"El Toro #4",1992.24,1992.24,4
+pizza,"Nonna's Kitchen #4",5963.28,2126.04,1
+pizza,Nonna's Kitchen,4005.18,1684.62,2
+pizza,"Nonna's Kitchen #2",2791.32,2176.53,3
+pizza,"Nonna's Kitchen #3",1433.07,1433.07,4
+ramen,"Noodle Bar #2",8024.48,2618.09,1
+ramen,"Noodle Bar #4",4354.25,2297.03,2
+ramen,Noodle Bar,2467.02,1613.64,3
+ramen,"Noodle Bar #3",1759.53,1759.53,4
+salads,"Leafy Co #5",7316.31,2506.89,1
+salads,Leafy Co,5637.47,1942.79,2
+salads,"Leafy Co #4",5152.99,2589.88,3
+salads,"Leafy Co #3",3006.73,1936.54,4
+sushi,"Sakura House #4",5933.55,2832.87,1
+sushi,Sakura House,3851.44,1861.54,2
+sushi,"Sakura House #2",3827.66,2115.95,3
+sushi,"Sakura House #3",2229.93,1863.63,4
+thai,"Bangkok Bites #3",7422.34,2207.02,1
+thai,"Bangkok Bites #2",6000.69,1543.71,2
+thai,"Bangkok Bites #4",2046.25,2046.25,3
+thai,Bangkok Bites,1935.86,1935.86,4
+vegan,"Green Fork #3",2257.71,1695.39,1
+vegan,"Green Fork #2",1839.94,1839.94,2
+vegan,"Green Fork #4",1707.51,1707.51,3
+vegan,Green Fork,1455.94,1455.94,4

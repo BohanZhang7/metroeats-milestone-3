@@ -1,0 +1,56 @@
+21:12:33  Running with dbt=1.10.15
+21:12:34  Registered adapter: duckdb=1.9.6
+21:12:34  Found 10 models, 1 snapshot, 22 data tests, 4 seeds, 4 sources, 473 macros
+21:12:34  
+21:12:34  Concurrency: 1 threads (target='dev')
+21:12:34  
+21:12:34  1 of 22 START test accepted_values_fct_order_lines_order_status__delivered__cancelled  [RUN]
+21:12:34  1 of 22 PASS accepted_values_fct_order_lines_order_status__delivered__cancelled  [PASS in 0.04s]
+21:12:34  2 of 22 START test customer_snapshot_versions .................................. [RUN]
+21:12:34  2 of 22 PASS customer_snapshot_versions ........................................ [PASS in 0.02s]
+21:12:34  3 of 22 START test not_null_dim_customer_customer_key .......................... [RUN]
+21:12:34  3 of 22 PASS not_null_dim_customer_customer_key ................................ [PASS in 0.01s]
+21:12:34  4 of 22 START test not_null_dim_date_date_key .................................. [RUN]
+21:12:34  4 of 22 PASS not_null_dim_date_date_key ........................................ [PASS in 0.02s]
+21:12:34  5 of 22 START test not_null_dim_menu_item_item_key ............................. [RUN]
+21:12:34  5 of 22 PASS not_null_dim_menu_item_item_key ................................... [PASS in 0.02s]
+21:12:34  6 of 22 START test not_null_dim_restaurant_restaurant_key ...................... [RUN]
+21:12:34  6 of 22 PASS not_null_dim_restaurant_restaurant_key ............................ [PASS in 0.01s]
+21:12:34  7 of 22 START test not_null_fct_order_lines_customer_key ....................... [RUN]
+21:12:34  7 of 22 PASS not_null_fct_order_lines_customer_key ............................. [PASS in 0.01s]
+21:12:34  8 of 22 START test not_null_fct_order_lines_date_key ........................... [RUN]
+21:12:34  8 of 22 PASS not_null_fct_order_lines_date_key ................................. [PASS in 0.01s]
+21:12:34  9 of 22 START test not_null_fct_order_lines_item_key ........................... [RUN]
+21:12:34  9 of 22 PASS not_null_fct_order_lines_item_key ................................. [PASS in 0.01s]
+21:12:34  10 of 22 START test not_null_fct_order_lines_order_line_key .................... [RUN]
+21:12:34  10 of 22 PASS not_null_fct_order_lines_order_line_key .......................... [PASS in 0.02s]
+21:12:34  11 of 22 START test not_null_fct_order_lines_order_status ...................... [RUN]
+21:12:34  11 of 22 PASS not_null_fct_order_lines_order_status ............................ [PASS in 0.01s]
+21:12:34  12 of 22 START test not_null_fct_order_lines_restaurant_key .................... [RUN]
+21:12:34  12 of 22 PASS not_null_fct_order_lines_restaurant_key .......................... [PASS in 0.01s]
+21:12:34  13 of 22 START test order_line_business_rules .................................. [RUN]
+21:12:34  13 of 22 PASS order_line_business_rules ........................................ [PASS in 0.02s]
+21:12:34  14 of 22 START test relationships_fct_order_lines_customer_key__customer_key__ref_dim_customer_  [RUN]
+21:12:34  14 of 22 PASS relationships_fct_order_lines_customer_key__customer_key__ref_dim_customer_  [PASS in 0.02s]
+21:12:34  15 of 22 START test relationships_fct_order_lines_date_key__date_key__ref_dim_date_  [RUN]
+21:12:34  15 of 22 PASS relationships_fct_order_lines_date_key__date_key__ref_dim_date_ .. [PASS in 0.02s]
+21:12:34  16 of 22 START test relationships_fct_order_lines_item_key__item_key__ref_dim_menu_item_  [RUN]
+21:12:34  16 of 22 PASS relationships_fct_order_lines_item_key__item_key__ref_dim_menu_item_  [PASS in 0.02s]
+21:12:34  17 of 22 START test relationships_fct_order_lines_restaurant_key__restaurant_key__ref_dim_restaurant_  [RUN]
+21:12:34  17 of 22 PASS relationships_fct_order_lines_restaurant_key__restaurant_key__ref_dim_restaurant_  [PASS in 0.01s]
+21:12:34  18 of 22 START test unique_dim_customer_customer_key ........................... [RUN]
+21:12:34  18 of 22 PASS unique_dim_customer_customer_key ................................. [PASS in 0.02s]
+21:12:34  19 of 22 START test unique_dim_date_date_key ................................... [RUN]
+21:12:35  19 of 22 PASS unique_dim_date_date_key ......................................... [PASS in 0.01s]
+21:12:35  20 of 22 START test unique_dim_menu_item_item_key .............................. [RUN]
+21:12:35  20 of 22 PASS unique_dim_menu_item_item_key .................................... [PASS in 0.01s]
+21:12:35  21 of 22 START test unique_dim_restaurant_restaurant_key ....................... [RUN]
+21:12:35  21 of 22 PASS unique_dim_restaurant_restaurant_key ............................. [PASS in 0.01s]
+21:12:35  22 of 22 START test unique_fct_order_lines_order_line_key ...................... [RUN]
+21:12:35  22 of 22 PASS unique_fct_order_lines_order_line_key ............................ [PASS in 0.01s]
+21:12:35  
+21:12:35  Finished running 22 data tests in 0 hours 0 minutes and 0.51 seconds (0.51s).
+21:12:35  
+21:12:35  Completed successfully
+21:12:35  
+21:12:35  Done. PASS=22 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=22

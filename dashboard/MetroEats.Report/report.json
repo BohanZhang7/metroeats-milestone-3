@@ -1,0 +1,99 @@
+{
+  "config": "{\"version\": \"5.59\", \"activeSectionIndex\": 0, \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.59\", \"type\": 2}}, \"settings\": {\"useStylableVisualContainerHeader\": true}}",
+  "sections": [
+    {
+      "name": "ReportSection01",
+      "displayName": "MetroEats   |   Delivered sales in 2024",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 12,
+          "y": 12,
+          "z": 0,
+          "width": 203,
+          "height": 687,
+          "tabOrder": 0,
+          "config": "{\"name\": \"b95aef111c13490e845f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 12, \"y\": 12, \"z\": 0, \"width\": 203, \"height\": 687, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_restaurant.cuisine\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_restaurant\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cuisine\"}, \"Name\": \"dim_restaurant.cuisine\", \"NativeReferenceName\": \"cuisine\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by cuisine'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 228,
+          "y": 12,
+          "z": 1000,
+          "width": 254,
+          "height": 105,
+          "tabOrder": 1000,
+          "config": "{\"name\": \"830f310033894d74a6e6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 228, \"y\": 12, \"z\": 1000, \"width\": 254, \"height\": 105, \"tabOrder\": 1000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fct_order_lines.Reported\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Reported\"}, \"Name\": \"fct_order_lines.Reported\", \"NativeReferenceName\": \"Reported\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'2024 delivered gross'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}, \"objects\": {\"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 490,
+          "y": 12,
+          "z": 2000,
+          "width": 254,
+          "height": 105,
+          "tabOrder": 2000,
+          "config": "{\"name\": \"552d59a0b607473e9175\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 490, \"y\": 12, \"z\": 2000, \"width\": 254, \"height\": 105, \"tabOrder\": 2000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fct_order_lines.Without 99\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Without 99\"}, \"Name\": \"fct_order_lines.Without 99\", \"NativeReferenceName\": \"Without 99\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Without quantity 99'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}, \"objects\": {\"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 752,
+          "y": 12,
+          "z": 3000,
+          "width": 254,
+          "height": 105,
+          "tabOrder": 3000,
+          "config": "{\"name\": \"139b45f51a61442d9f0f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 752, \"y\": 12, \"z\": 3000, \"width\": 254, \"height\": 105, \"tabOrder\": 3000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fct_order_lines.Share flagged\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Share flagged\"}, \"Name\": \"fct_order_lines.Share flagged\", \"NativeReferenceName\": \"Share flagged\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Sales from 99 lines'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}, \"objects\": {\"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1014,
+          "y": 12,
+          "z": 4000,
+          "width": 254,
+          "height": 105,
+          "tabOrder": 4000,
+          "config": "{\"name\": \"09a6a151c1cf46c381b6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1014, \"y\": 12, \"z\": 4000, \"width\": 254, \"height\": 105, \"tabOrder\": 4000}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fct_order_lines.Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Orders\"}, \"Name\": \"fct_order_lines.Orders\", \"NativeReferenceName\": \"Orders\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Delivered orders'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}, \"objects\": {\"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"labels\": [{\"properties\": {\"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 228,
+          "y": 130,
+          "z": 5000,
+          "width": 1040,
+          "height": 267,
+          "tabOrder": 5000,
+          "config": "{\"name\": \"ae0dd56ed03945aab907\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 228, \"y\": 130, \"z\": 5000, \"width\": 1040, \"height\": 267, \"tabOrder\": 5000}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_date.month_name\"}], \"Y\": [{\"queryRef\": \"fct_order_lines.Reported\"}, {\"queryRef\": \"fct_order_lines.Without 99\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"month_name\"}, \"Name\": \"dim_date.month_name\", \"NativeReferenceName\": \"month_name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Reported\"}, \"Name\": \"fct_order_lines.Reported\", \"NativeReferenceName\": \"Reported\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Without 99\"}, \"Name\": \"fct_order_lines.Without 99\", \"NativeReferenceName\": \"Without 99\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"month_name\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'When did quantity 99 lines lift monthly sales?'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 228,
+          "y": 409,
+          "z": 6000,
+          "width": 515,
+          "height": 298,
+          "tabOrder": 6000,
+          "config": "{\"name\": \"2dce7fa8bb4043f086c0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 228, \"y\": 409, \"z\": 6000, \"width\": 515, \"height\": 298, \"tabOrder\": 6000}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_restaurant.cuisine\"}], \"Y\": [{\"queryRef\": \"fct_order_lines.Reported\"}, {\"queryRef\": \"fct_order_lines.Without 99\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_restaurant\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cuisine\"}, \"Name\": \"dim_restaurant.cuisine\", \"NativeReferenceName\": \"cuisine\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Reported\"}, \"Name\": \"fct_order_lines.Reported\", \"NativeReferenceName\": \"Reported\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Without 99\"}, \"Name\": \"fct_order_lines.Without 99\", \"NativeReferenceName\": \"Without 99\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Without 99\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Which cuisines lead without those lines?'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 755,
+          "y": 409,
+          "z": 7000,
+          "width": 513,
+          "height": 298,
+          "tabOrder": 7000,
+          "config": "{\"name\": \"156a236dfe114ac2ac37\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 755, \"y\": 409, \"z\": 7000, \"width\": 513, \"height\": 298, \"tabOrder\": 7000}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_menu_item.item_category\"}], \"Y\": [{\"queryRef\": \"fct_order_lines.Flagged sales\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"dim_menu_item\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"fct_order_lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"item_category\"}, \"Name\": \"dim_menu_item.item_category\", \"NativeReferenceName\": \"item_category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Flagged sales\"}, \"Name\": \"fct_order_lines.Flagged sales\", \"NativeReferenceName\": \"Flagged sales\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Flagged sales\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Which categories need review first?'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "resourcePackages": [],
+  "layoutOptimization": 0
+}

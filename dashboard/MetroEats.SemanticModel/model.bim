@@ -1,0 +1,224 @@
+{
+  "name": "MetroEats",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "StarFolder",
+        "kind": "m",
+        "expression": "\"D:\\Master Program\\ALY6600\\Milestone4\\MetroEats\\dashboard\\star\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "tables": [
+      {
+        "name": "fct_order_lines",
+        "columns": [
+          {
+            "name": "order_line_key",
+            "dataType": "string",
+            "sourceColumn": "order_line_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_id",
+            "dataType": "int64",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "restaurant_key",
+            "dataType": "string",
+            "sourceColumn": "restaurant_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "item_key",
+            "dataType": "string",
+            "sourceColumn": "item_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "gross_amount",
+            "dataType": "decimal",
+            "sourceColumn": "gross_amount",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "comparison",
+            "dataType": "decimal",
+            "sourceColumn": "comparison",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "flagged",
+            "dataType": "decimal",
+            "sourceColumn": "flagged",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fct_order_lines",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let Source = Csv.Document(File.Contents(StarFolder & \"\\fct_order_lines.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]), Headers = Table.PromoteHeaders(Source,[PromoteAllScalars=true]) in Table.TransformColumnTypes(Headers,{{\"order_line_key\", type text},{\"order_id\", Int64.Type},{\"date_key\", Int64.Type},{\"restaurant_key\", type text},{\"item_key\", type text},{\"gross_amount\", Currency.Type},{\"comparison\", Currency.Type},{\"flagged\", Currency.Type}},\"en-US\")"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Reported",
+            "expression": "SUM(fct_order_lines[gross_amount])",
+            "formatString": "$#,0.00"
+          },
+          {
+            "name": "Without 99",
+            "expression": "SUM(fct_order_lines[comparison])",
+            "formatString": "$#,0.00"
+          },
+          {
+            "name": "Flagged sales",
+            "expression": "SUM(fct_order_lines[flagged])",
+            "formatString": "$#,0.00"
+          },
+          {
+            "name": "Share flagged",
+            "expression": "DIVIDE([Flagged sales], [Reported])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Orders",
+            "expression": "DISTINCTCOUNT(fct_order_lines[order_id])",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "dim_restaurant",
+        "columns": [
+          {
+            "name": "restaurant_key",
+            "dataType": "string",
+            "sourceColumn": "restaurant_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "cuisine",
+            "dataType": "string",
+            "sourceColumn": "cuisine",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "restaurant_name",
+            "dataType": "string",
+            "sourceColumn": "restaurant_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_restaurant",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let Source = Csv.Document(File.Contents(StarFolder & \"\\dim_restaurant.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]), Headers = Table.PromoteHeaders(Source,[PromoteAllScalars=true]) in Table.TransformColumnTypes(Headers,{{\"restaurant_key\", type text},{\"cuisine\", type text},{\"restaurant_name\", type text}},\"en-US\")"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_menu_item",
+        "columns": [
+          {
+            "name": "item_key",
+            "dataType": "string",
+            "sourceColumn": "item_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "item_category",
+            "dataType": "string",
+            "sourceColumn": "item_category",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_menu_item",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let Source = Csv.Document(File.Contents(StarFolder & \"\\dim_menu_item.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]), Headers = Table.PromoteHeaders(Source,[PromoteAllScalars=true]) in Table.TransformColumnTypes(Headers,{{\"item_key\", type text},{\"item_category\", type text}},\"en-US\")"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_date",
+        "columns": [
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_number",
+            "dataType": "int64",
+            "sourceColumn": "month_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none",
+            "sortByColumn": "month_number"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "let Source = Csv.Document(File.Contents(StarFolder & \"\\dim_date.csv\"),[Delimiter=\",\",Encoding=65001,QuoteStyle=QuoteStyle.Csv]), Headers = Table.PromoteHeaders(Source,[PromoteAllScalars=true]) in Table.TransformColumnTypes(Headers,{{\"date_key\", Int64.Type},{\"month_number\", Int64.Type},{\"month_name\", type text}},\"en-US\")"
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "d26f7cf4-1984-4918-bba0-889edc26b2c9",
+        "fromTable": "fct_order_lines",
+        "fromColumn": "restaurant_key",
+        "toTable": "dim_restaurant",
+        "toColumn": "restaurant_key"
+      },
+      {
+        "name": "181cf136-51a4-4a2d-81b6-4a3273a908ba",
+        "fromTable": "fct_order_lines",
+        "fromColumn": "item_key",
+        "toTable": "dim_menu_item",
+        "toColumn": "item_key"
+      },
+      {
+        "name": "3b6c70ae-0749-4c13-bf21-ade81ba5a573",
+        "fromTable": "fct_order_lines",
+        "fromColumn": "date_key",
+        "toTable": "dim_date",
+        "toColumn": "date_key"
+      }
+    ]
+  }
+}

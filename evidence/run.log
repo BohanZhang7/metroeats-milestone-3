@@ -1,0 +1,32 @@
+21:12:30  Running with dbt=1.10.15
+21:12:30  Registered adapter: duckdb=1.9.6
+21:12:31  Found 10 models, 1 snapshot, 22 data tests, 4 seeds, 4 sources, 473 macros
+21:12:31  
+21:12:31  Concurrency: 1 threads (target='dev')
+21:12:31  
+21:12:31  1 of 10 START sql table model main.dim_date .................................... [RUN]
+21:12:31  1 of 10 OK created sql table model main.dim_date ............................... [OK in 0.07s]
+21:12:31  2 of 10 START sql view model main.stg_customers ................................ [RUN]
+21:12:31  2 of 10 OK created sql view model main.stg_customers ........................... [OK in 0.03s]
+21:12:31  3 of 10 START sql view model main.stg_menu_items ............................... [RUN]
+21:12:31  3 of 10 OK created sql view model main.stg_menu_items .......................... [OK in 0.02s]
+21:12:31  4 of 10 START sql view model main.stg_orders ................................... [RUN]
+21:12:31  4 of 10 OK created sql view model main.stg_orders .............................. [OK in 0.02s]
+21:12:31  5 of 10 START sql view model main.stg_restaurants .............................. [RUN]
+21:12:31  5 of 10 OK created sql view model main.stg_restaurants ......................... [OK in 0.03s]
+21:12:31  6 of 10 START sql table model main.dim_customer ................................ [RUN]
+21:12:31  6 of 10 OK created sql table model main.dim_customer ........................... [OK in 0.03s]
+21:12:31  7 of 10 START sql table model main.dim_menu_item ............................... [RUN]
+21:12:31  7 of 10 OK created sql table model main.dim_menu_item .......................... [OK in 0.03s]
+21:12:31  8 of 10 START sql view model main.int_order_lines .............................. [RUN]
+21:12:31  8 of 10 OK created sql view model main.int_order_lines ......................... [OK in 0.03s]
+21:12:31  9 of 10 START sql table model main.dim_restaurant .............................. [RUN]
+21:12:31  9 of 10 OK created sql table model main.dim_restaurant ......................... [OK in 0.03s]
+21:12:31  10 of 10 START sql table model main.fct_order_lines ............................ [RUN]
+21:12:31  10 of 10 OK created sql table model main.fct_order_lines ....................... [OK in 0.05s]
+21:12:31  
+21:12:31  Finished running 5 table models, 5 view models in 0 hours 0 minutes and 0.50 seconds (0.50s).
+21:12:31  
+21:12:31  Completed successfully
+21:12:31  
+21:12:31  Done. PASS=10 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=10
